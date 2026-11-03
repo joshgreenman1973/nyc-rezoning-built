@@ -201,7 +201,7 @@ footer{margin:56px 0 64px;border-top:1.5px solid var(--ink);padding-top:16px;
     <h2>Every line the city drew</h2>
     <span class="note" id="map-note"></span>
   </div>
-  <p class="intro">Each shape is one adopted zoning map amendment. Color it by what the change was for, or by how much housing was actually finished inside it. Click any shape for its record. Where shapes overlap, the land was rezoned more than once.</p>
+  <p class="intro">Each shape is one adopted zoning map amendment. Color it by what the change was for, or by how much housing was finished inside it. Click any shape for its record. Where shapes overlap, the land was rezoned more than once.</p>
   <div class="mapshell">
     <div class="mapbar">
       <button data-m="kind" aria-pressed="true">Color by purpose</button>
@@ -218,7 +218,7 @@ footer{margin:56px 0 64px;border-top:1.5px solid var(--ink);padding-top:16px;
     <h2>How much land, which direction</h2>
     <span class="note">drawn to scale, mature rezonings</span>
   </div>
-  <p class="intro">The squares below are proportional to acreage. This is the part of the story that the debate usually skips: the city has spent far more of its map lowering density than raising it.</p>
+  <p class="intro">The squares below are proportional to acreage. The city has spent far more of its map lowering density than raising it.</p>
   <div class="landwrap"><div class="landrow" id="landrow"></div></div>
 </section>
 
@@ -227,7 +227,7 @@ footer{margin:56px 0 64px;border-top:1.5px solid var(--ink);padding-top:16px;
     <h2>What happened inside the lines</h2>
     <span class="note" id="rate-note"></span>
   </div>
-  <p class="intro">Net new permanent homes completed inside each group of boundaries, per acre, counting only completions after the rezoning took effect. Read this as two separate stories rather than one ratio: the downzoned neighborhoods stayed roughly as they were, which is what those rezonings were for, and the upzoned sites filled in with housing, which is what those were for. Each program, by this measure, worked.</p>
+  <p class="intro">Net new permanent homes completed inside each group of boundaries, per acre, counting only completions after the rezoning took effect. Read this as two separate results rather than one ratio: the downzoned neighborhoods stayed roughly as they were, which is what those rezonings were for, and the upzoned sites filled in with housing, which is what those were for. Each program, by this measure, worked.</p>
   <div class="rates" id="ratebars"></div>
 
   <div id="hard" class="hardbox">
@@ -303,7 +303,7 @@ footer{margin:56px 0 64px;border-top:1.5px solid var(--ink);padding-top:16px;
     <ul>
       <li><b>Boundaries</b> are the Department of City Planning's adopted zoning map amendments, projected to New York State Plane so that acreage is measured rather than estimated.</li>
       <li><b>Housing</b> is the department's own housing database: every residential job completed since 2010, geocoded, measured as net change in permanent units. Each is dropped into whichever boundaries contain it.</li>
-      <li><b>Purpose</b> is the city's own where the city states one: its published classification of the 2002 to 2013 program, joined on ULURP number. For 2016 onward the city publishes no purpose field, so upzonings are identified by the presence of a Mandatory Inclusionary Housing area, which requires affordable housing in exchange for added capacity. That identification is this project's inference, not the city's label, and it produces most of the upzonings counted here.</li>
+      <li><b>Purpose</b> is the city's own where the city states one: its published classification of the 2002 to 2013 program, joined on Uniform Land Use Review Procedure (ULURP) number. For 2016 onward the city publishes no purpose field, so upzonings are identified by the presence of a Mandatory Inclusionary Housing area, which requires affordable housing in exchange for added capacity. That identification is this project's inference, not the city's label, and it produces most of the upzonings counted here.</li>
     </ul>
   </div>
 </section>
@@ -313,7 +313,7 @@ footer{margin:56px 0 64px;border-top:1.5px solid var(--ink);padding-top:16px;
   <button class="caution-btn" id="caution-btn">And please read this AI caution.</button>
   <div class="caution" id="caution">
     <p>Everything substantive here (the concept, the choice of data, the questions asked of it and the desired layout) was directed by the author, a human. The coding, the spatial work and the file wrangling were primarily in the hands of Anthropic's Claude and Claude Code, under close and skeptical direction.</p>
-    <p>Quality control actually performed on this project: acreage is computed in a projected coordinate system rather than from degrees; an early version wrongly attributed Mandatory Inclusionary Housing areas to older rezonings that merely contained them, which was caught and fixed by requiring the dates to match; rates are divided by observed years so that rezonings predating the housing data are not flattered or penalised; citywide totals are deduplicated by job number because boundaries overlap; the purpose classification is the city's own, with no category invented here; the fetch scripts fail loudly rather than write a truncated file; and every headline figure was independently recomputed from the raw data by a reviewer working blind, with no knowledge of how the page was built.</p>
+    <p>Quality control performed on this project: acreage is computed in a projected coordinate system rather than from degrees; an early version wrongly attributed Mandatory Inclusionary Housing areas to older rezonings that merely contained them, which was caught and fixed by requiring the dates to match; rates are divided by observed years so that rezonings predating the housing data are not flattered or penalised; citywide totals are deduplicated by job number because boundaries overlap; the purpose classification is the city's own, with no category invented here; the fetch scripts fail loudly rather than write a truncated file; and every headline figure was independently recomputed from the raw data by a reviewer working blind, with no knowledge of how the page was built.</p>
     <p>The risks of using AI remain. If you spot a red flag in anything presented here, please say so.</p>
   </div>
   <p class="byline" style="font-size:.78rem;opacity:.75;margin-top:.9rem">Built by Josh Greenman.</p>

@@ -10,7 +10,7 @@ New York City lowered density on roughly 44,000 acres and raised it on about
 4,600. The land where it allowed more housing produced about twenty times as
 many homes per acre as the land where it lowered density.
 
-## Important caveat
+## Caveat
 
 This is a record of what happened inside the lines, not a measurement of what
 the rezonings caused. A boundary containing four thousand new homes may have
