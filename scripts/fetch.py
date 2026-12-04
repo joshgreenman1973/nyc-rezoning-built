@@ -110,7 +110,9 @@ def main():
     print("What rezoning built - fetching")
 
     print("\n[1/4] adopted zoning map amendments (nyzma)")
-    zma = arcgis_all("nyzma", where="STATUS='Adopted'", expect_min=1000)
+    # City Planning recoded STATUS in late 2026 from text to codes:
+    # '1' = adopted, '2' = certified (still in review). Accept either form.
+    zma = arcgis_all("nyzma", where="STATUS IN ('Adopted','1')", expect_min=1000)
     save("nyzma.json", zma)
 
     print("\n[2/4] DCP purpose classification, 2002-2013")
